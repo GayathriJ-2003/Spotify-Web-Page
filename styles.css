@@ -1,0 +1,340 @@
+* {
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+            font-family: "DM Sans", sans-serif;
+
+        }
+
+        nav {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            height: 70px;
+            margin: 0px;
+            align-items: center;
+            padding: 0px 220px;
+            background-color: black;
+            color: white;
+
+        }
+
+        #svg {
+
+            width: 120px;
+            height: 100px;
+
+            display: flex;
+            align-items: center;
+
+        }
+
+        #header {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            font-weight: bolder;
+
+        }
+
+        .A1 {
+            text-decoration: none;
+            color: white;
+        }
+        .banner {
+            background-image: url(./imgi_11_desktop-hero.jpg);
+            height: 520px;
+            width: 100%;
+            background-position: center 38%;
+            background-size: cover;
+            background-attachment: scroll;
+            background-repeat: no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .banner-content {
+            max-width: 600px;
+            transform: translateY(65px);
+        }
+
+        .banner h2 {
+            font-size: 52px;
+            line-height: 1.15;
+            margin-bottom: 28px;
+        }
+
+        .banner button {
+            border: none;
+            border-radius: 999px;
+            padding: 14px 28px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        .O1{
+            display: flex;
+            width: 300px;
+            height: 350px;
+            
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            
+
+        }
+        .options {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-content: flex-start;
+            gap: 8px 20px;
+            padding: 40px 80px 60px;
+            /* min-height: 500px; */
+        }
+
+        .options > h1 {
+            width: 100%;
+            text-align: center;
+            margin: 0 0 8px;
+            font-size: 40px;
+            /* line-height: 1.2; */
+        }
+
+        .H11{
+            font-size: 20px;
+        }
+        #third{
+            background-color: rgb(30, 250, 96);
+            height: 459px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        
+            
+
+
+        }
+        #rd{
+            display: flex;
+            align-items: center;
+            justify-content:end;
+            width: 600px;   
+        }
+        #fourth{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 50px 250px;
+            height: 450px;
+            
+        }
+        .F1{
+            padding: 10px 20px;
+            border-bottom:1px solid rgba(0, 0, 0, 0.326) ;
+            display: flex;
+            width: 100%;
+            flex-direction: row;
+            justify-content: space-between;
+            margin-bottom: 25px;
+            position: relative;
+            
+
+        }
+        .F1 a{
+            margin-bottom: 15px;
+            text-decoration: none;
+            color: black;
+            font-family:"DM Sans", sans-serif ;
+            font-weight: bolder;
+            font-size: 18px;
+        }
+        #fourth h1{
+            
+            font-size: 45px;
+            font-weight:bolder;
+        }
+        .F1 a:hover{
+            text-decoration: underline;
+           
+        }
+        #fifth{
+            height: 480px;
+            background-image: url(./imgi_17_desktop-closing.jpg);
+            background-position: center 38%;
+            background-size: cover;
+            background-attachment: scroll;
+            background-repeat: no-repeat;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items:center ;
+            gap: 30px;
+        }
+        #fifth h1{
+            font-size: 60px;
+            margin-top: 120px;
+            color: white;
+        }
+        #fifth button{
+            border: none;
+            padding: 13px 30px;
+            
+            border-radius: 999px;
+            font-size: 15px;
+            font-weight: bold;
+            transition: transform 0.2s;
+        }
+        #svg2{
+            
+             
+           
+            
+            margin-top: -20px;
+            background-color: black;
+        }
+        #footer{
+            display: flex;
+            flex-direction: row;
+            gap: 80px;
+            align-items: center;
+            justify-content:center;
+            align-items: start;
+            height: 450px;
+            
+            padding-top: 80px;
+            color: white;
+            background-color: black;
+            
+        }
+        .last{
+            display: flex;
+            flex-direction: column;
+           
+            gap: 20px;
+        }
+        #footer h1{
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.495);
+        }
+        #footer a{
+            text-decoration: none;
+            color: white;
+
+        }
+        #footer a:hover{
+            
+            color: rgb(30, 250, 96);
+        }
+        #footi{
+            display: flex;
+            flex-direction: row;
+            gap: 50px;
+            
+        }
+        #b{
+            transform: scale(1.7);
+        }
+        .last2{
+            height: 100px;
+            background-color: black;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .copy{
+            display: flex;
+            flex-direction: row;
+            color: rgba(255, 255, 255, 0.473);
+            gap: 20px;
+        }
+        .inner{
+            display: flex;
+            justify-content: space-between;
+            flex-direction: row;
+            width: 1100px;
+            
+            height: 100%;
+        }
+        .inner a{
+            color: white;
+            text-decoration: none;
+            color: rgba(255, 255, 255, 0.43);
+        }
+        #la1{
+            display: flex;
+            gap: 20px;
+            font-size: 14px;
+            
+        }
+        #la2{
+            display: flex;
+            flex-direction: column;
+            font-size: 13px;
+            gap: 20px;
+            color: rgba(255, 255, 255, 0.516);
+            
+        }
+        .inner a:hover{
+            color: rgb(30, 250, 96);
+        }
+        .copy:hover{
+            color:rgb(30, 250, 96) ;
+            cursor: pointer;
+        }
+        #footi:hover{
+            cursor: pointer;
+        }
+        .button:hover{
+            transform: scale(1.1);
+            cursor: pointer;
+        }
+        .F1:hover{
+            background-color: rgba(0, 0, 0, 0.081)
+        }
+        #header a:hover{
+            color:rgb(30, 250, 96);
+        }
+        .plan-dropdown {
+            position: relative;
+        }
+
+        .dropdown-menu {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            z-index: 10;
+            display: none;
+            width: 330px;
+            padding-top: 10px;
+            color: white;
+            background-color: rgb(45, 44, 44);
+            
+            padding: 10px 0px;
+        }
+
+        .plan-dropdown:hover .dropdown-menu,
+        .plan-dropdown:focus-within .dropdown-menu {
+            display: block;
+        }
+
+        .dropdown-item {
+            padding: 30px 20px;
+        }
+
+        .dropdown-item:hover {
+            background-color: rgba(255, 255, 255, 0.12);
+        }
+
+        .dropdown-item p{
+            font-size: 12px;
+            font-weight: 500;
+        }
